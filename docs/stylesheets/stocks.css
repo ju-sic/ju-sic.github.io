@@ -11,6 +11,7 @@
   --st-pill-fg: #ffffff;
   --st-bull: #15803d;
   --st-bear: #dc2626;
+  --st-mark: rgba(250, 204, 21, 0.38);
   min-width: 0;
   container-type: inline-size;
   color: var(--st-ink);
@@ -29,6 +30,17 @@
   --st-pill-fg: #0d0d0d;
   --st-bull: #4ade80;
   --st-bear: #f87171;
+  --st-mark: rgba(250, 204, 21, 0.24);
+}
+
+.md-typeset .kb-stock mark.st-hl {
+  color: var(--st-strong);
+  font-weight: 600;
+  padding: 0 0.14em;
+  border-radius: 2px;
+  background: transparent linear-gradient(transparent 62%, var(--st-mark) 62%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 .md-typeset .kb-stock > * {
