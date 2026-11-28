@@ -305,6 +305,7 @@ nav:
   - 주식투자 Q&A:
       - 2026년:
           - 11월:
+              - "'Mark to Swap' 보고서 해설과 증시 전망 (AI 부채·CDS 오가격)": questions/2026/11/mark-to-swap-ai-datacenter-debt-and-cds-outlook.md
               - "JP모건 2027년 재하락 경고와 연말 AI 반등론 검증": questions/2026/11/jpmorgan-2027-crash-warning-and-ai-rebound-analysis.md
               - "미국 증시 급락 원인과 TQQQ '첫 급락 매수' 전략 정밀 검증": questions/2026/11/us-market-selloff-and-tqqq-dip-buying-strategy.md
           - 10월:

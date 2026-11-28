@@ -2384,7 +2384,7 @@ vegachart:not(.vega-embed) {
 .md-typeset a.kb-nav-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 0.35rem;
   padding: 0.9rem 1rem;
   background: var(--kb-bg);
@@ -2449,10 +2449,6 @@ vegachart:not(.vega-embed) {
   .md-typeset .kb-nav-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .md-typeset a.kb-nav-card--lead {
-    grid-column: 1 / -1;
-  }
 }
 
 @media screen and (min-width: 56em) {
@@ -2460,12 +2456,13 @@ vegachart:not(.vega-embed) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  /* 8개 메뉴를 3×3 직사각형(리드 2칸 + 일반 7칸 = 9칸)으로 빈칸 없이 정렬 */
   .md-typeset a.kb-nav-card--lead {
-    padding: 1.05rem 1.15rem;
+    grid-column: span 2;
   }
 
   .md-typeset a.kb-nav-card--lead .kb-nav-card__title {
-    font-size: 0.98rem;
+    font-size: 0.96rem;
   }
 }
 
