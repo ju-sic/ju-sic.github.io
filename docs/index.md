@@ -48,12 +48,12 @@
 </div>
 <p class="kb-nav-card__desc">상하이 블랙웰 발견·국민연금 202조·CTA 1,000억 매도·자사주 2배 팩트체크</p>
 </a>
-<a class="kb-nav-card" href="youtube/stanley-druckenmiller/2026/11/">
+<a class="kb-nav-card" href="youtube/michael-burry/2026/11/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">유튜브조사</span>
-<span class="kb-nav-card__meta">11.28 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">11.29 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">김영익 교수·스탠리 드러켄밀러 최근 방송·인터뷰 전망 및 원본 링크 정리</p>
+<p class="kb-nav-card__desc">마이클 버리·김영익 교수·스탠리 드러켄밀러 최근 방송·인터뷰 전망 및 원본 링크 정리</p>
 </a>
 <a class="kb-nav-card" href="records/2026/trade-track-record/">
 <div class="kb-nav-card__top">
@@ -645,10 +645,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **유튜브조사** | 마이클 버리 2026년 11월 전망 (나스닥 풋 청산·일시적 롱 · 현금 25% · 엔비디아 $200 재공매도 예고) | 2026-11-29 | [문서 열기](youtube/michael-burry/2026/11.md) |
 | **주식투자 Q&A** | JP모건 2027년 재하락 경고와 연말 AI 반등론 검증 (약세장 3단계 · CDS · 김영익·드러켄밀러 교차 분석) | 2026-11-28 | [문서 열기](questions/2026/11/jpmorgan-2027-crash-warning-and-ai-rebound-analysis.md) |
 | **유튜브조사** | 스탠리 드러켄밀러 2026년 11월 전망 (시장 관망·자본 보존 · 구리 숏 · TSMC -94.5% · 금광주 편입) | 2026-11-28 | [문서 열기](youtube/stanley-druckenmiller/2026/11.md) |
 | **유튜브조사** | 김영익 교수 2026년 11월 증시 전망 (선행지수 하락 · 코스피 4,100 ~ 5,300 · 2027년 기회) | 2026-11-28 | [문서 열기](youtube/kim-young-ik/2026/11.md) |
-| **찌라시** | 상하이 블랙웰 발견 · 국민연금 202조 · 골드만 CTA 1,000억 · SK하이닉스 자사주 2배 팩트체크 | 2026-11-28 | [문서 열기](rumors/2026/11/28.md) |
 
 ---
 
