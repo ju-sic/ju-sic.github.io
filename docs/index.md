@@ -34,19 +34,19 @@
 </div>
 <p class="kb-nav-card__desc">'Mark to Swap' AI 부채·CDS 해설, JP모건 2027년 경고, TQQQ 전략 검증</p>
 </a>
-<a class="kb-nav-card" href="sentiment/2026/11/28/">
+<a class="kb-nav-card" href="sentiment/2026/11/29/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">인터넷 민심</span>
-<span class="kb-nav-card__meta">11.28 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">11.29 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">블라인드·X.com·스레드 통합 공포·탐욕 지수, 명예의 전당 및 종목별 민심</p>
 </a>
-<a class="kb-nav-card" href="rumors/2026/11/28/">
+<a class="kb-nav-card" href="rumors/2026/11/29/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">찌라시</span>
-<span class="kb-nav-card__meta">11.28 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">11.29 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">상하이 블랙웰 발견·국민연금 202조·CTA 1,000억 매도·자사주 2배 팩트체크</p>
+<p class="kb-nav-card__desc">12/6 미 23시간 거래·은행 파산·엔비디아 CFO·증안펀드·WLFI -50% 팩트체크</p>
 </a>
 <a class="kb-nav-card" href="youtube/michael-burry/2026/11/">
 <div class="kb-nav-card__top">
@@ -72,16 +72,16 @@
 <div class="kb-fg-home" markdown="1">
 <div class="kb-fg-home__head">
 <div class="kb-fg-home__score-wrap">
-<span class="kb-fg-home__score" style="color:#64748b">52</span>
+<span class="kb-fg-home__score" style="color:#ea580c">27</span>
 <span class="kb-fg-home__max">/ 100</span>
-<span class="kb-fg-home__badge" style="color:#64748b">중립</span>
-<span class="kb-fg-home__delta">전일 대비 +19p</span>
+<span class="kb-fg-home__badge" style="color:#ea580c">공포</span>
+<span class="kb-fg-home__delta">전일 대비 -25p</span>
 </div>
-<div class="kb-fg-home__meta"><span>2026.11.28 기준 · 2,781건</span><a class="kb-fg-home__link" href="sentiment/2026/11/28/">상세 리포트 →</a></div>
+<div class="kb-fg-home__meta"><span>2026.11.29 기준 · 1,991건</span><a class="kb-fg-home__link" href="sentiment/2026/11/29/">상세 리포트 →</a></div>
 </div>
 <div class="kb-fg-home__sub">
 <div class="kb-fg-home__zones"><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#dc2626"></span>극단적 공포 0 ~ 24</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#ea580c"></span>공포 25 ~ 44</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#64748b"></span>중립 45 ~ 55</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#16a34a"></span>탐욕 56 ~ 74</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#2563eb"></span>극단적 탐욕 75 ~ 100</span></div>
-<span class="kb-fg-home__sites">블라인드 47 · X.com 53 · 스레드 57</span>
+<span class="kb-fg-home__sites">블라인드 27 · X.com 16 · 스레드 38</span>
 </div>
 
 ```vegalite
@@ -167,6 +167,16 @@
         "delta_str": "+19p",
         "sites_str": "블라인드 47 · X.com 53 · 스레드 57",
         "posts_str": "2,781건"
+      },
+      {
+        "date": "2026-11-29",
+        "date_short": "11/29",
+        "score": 27,
+        "grade": "공포",
+        "grade_color": "#ea580c",
+        "delta_str": "-25p",
+        "sites_str": "블라인드 27 · X.com 16 · 스레드 38",
+        "posts_str": "1,991건"
       }
     ]
   },
@@ -645,10 +655,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **인터넷 민심** | 2026-11-29 통합 민심 (공포·탐욕 27점 `-25p` · X.com 16점 극단적 공포 · 미 23시간 거래·은행 파산·현대차 위기론) | 2026-11-29 | [문서 열기](sentiment/2026/11/29.md) |
+| **찌라시** | 12/6 미 23시간 거래·유나이티드 피델리티 파산·엔비디아 CFO 해임설·증안펀드 20조·WLFI -50% 팩트체크 | 2026-11-29 | [문서 열기](rumors/2026/11/29.md) |
 | **주식투자 Q&A** | 'Mark to Swap' 보고서 해설과 증시 전망 (AI 데이터센터 부채·CDS 5.3단계 괴리·2027년 신용 경색) | 2026-11-29 | [문서 열기](questions/2026/11/mark-to-swap-ai-datacenter-debt-and-cds-outlook.md) |
 | **유튜브조사** | 마이클 버리 2026년 11월 전망 (나스닥 풋 청산·일시적 롱 · 현금 25% · 엔비디아 $200 재공매도 예고) | 2026-11-29 | [문서 열기](youtube/michael-burry/2026/11.md) |
-| **주식투자 Q&A** | JP모건 2027년 재하락 경고와 연말 AI 반등론 검증 (약세장 3단계 · CDS · 김영익·드러켄밀러 교차 분석) | 2026-11-28 | [문서 열기](questions/2026/11/jpmorgan-2027-crash-warning-and-ai-rebound-analysis.md) |
-| **유튜브조사** | 스탠리 드러켄밀러 2026년 11월 전망 (시장 관망·자본 보존 · 구리 숏 · TSMC -94.5% · 금광주 편입) | 2026-11-28 | [문서 열기](youtube/stanley-druckenmiller/2026/11.md) |
 
 ---
 
