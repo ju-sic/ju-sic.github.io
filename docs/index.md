@@ -34,19 +34,19 @@
 </div>
 <p class="kb-nav-card__desc">'Mark to Swap' AI 부채·CDS 해설, JP모건 2027년 경고, TQQQ 전략 검증</p>
 </a>
-<a class="kb-nav-card" href="sentiment/2026/11/29/">
+<a class="kb-nav-card" href="sentiment/2026/11/30/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">인터넷 민심</span>
-<span class="kb-nav-card__meta">11.29 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">11.30 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">블라인드·X.com·스레드 통합 공포·탐욕 지수, 명예의 전당 및 종목별 민심</p>
 </a>
-<a class="kb-nav-card" href="rumors/2026/11/29/">
+<a class="kb-nav-card" href="rumors/2026/11/30/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">찌라시</span>
-<span class="kb-nav-card__meta">11.29 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">11.30 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">12/6 미 23시간 거래·은행 파산·엔비디아 CFO·증안펀드·WLFI -50% 팩트체크</p>
+<p class="kb-nav-card__desc">앤트로픽 암호·사보타주·테슬라 3.4조 합병·GB300·증안펀드·연준 3조 팩트체크</p>
 </a>
 <a class="kb-nav-card" href="youtube/michael-burry/2026/11/">
 <div class="kb-nav-card__top">
@@ -72,16 +72,16 @@
 <div class="kb-fg-home" markdown="1">
 <div class="kb-fg-home__head">
 <div class="kb-fg-home__score-wrap">
-<span class="kb-fg-home__score" style="color:#ea580c">27</span>
+<span class="kb-fg-home__score" style="color:#ea580c">39</span>
 <span class="kb-fg-home__max">/ 100</span>
 <span class="kb-fg-home__badge" style="color:#ea580c">공포</span>
-<span class="kb-fg-home__delta">전일 대비 -25p</span>
+<span class="kb-fg-home__delta">전일 대비 +12p</span>
 </div>
-<div class="kb-fg-home__meta"><span>2026.11.29 기준 · 1,991건</span><a class="kb-fg-home__link" href="sentiment/2026/11/29/">상세 리포트 →</a></div>
+<div class="kb-fg-home__meta"><span>2026.11.30 기준 · 2,477건</span><a class="kb-fg-home__link" href="sentiment/2026/11/30/">상세 리포트 →</a></div>
 </div>
 <div class="kb-fg-home__sub">
 <div class="kb-fg-home__zones"><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#dc2626"></span>극단적 공포 0 ~ 24</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#ea580c"></span>공포 25 ~ 44</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#64748b"></span>중립 45 ~ 55</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#16a34a"></span>탐욕 56 ~ 74</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#2563eb"></span>극단적 탐욕 75 ~ 100</span></div>
-<span class="kb-fg-home__sites">블라인드 27 · X.com 16 · 스레드 38</span>
+<span class="kb-fg-home__sites">블라인드 35 · X.com 36 · 스레드 47</span>
 </div>
 
 ```vegalite
@@ -177,6 +177,16 @@
         "delta_str": "-25p",
         "sites_str": "블라인드 27 · X.com 16 · 스레드 38",
         "posts_str": "1,991건"
+      },
+      {
+        "date": "2026-11-30",
+        "date_short": "11/30",
+        "score": 39,
+        "grade": "공포",
+        "grade_color": "#ea580c",
+        "delta_str": "+12p",
+        "sites_str": "블라인드 35 · X.com 36 · 스레드 47",
+        "posts_str": "2,477건"
       }
     ]
   },
@@ -655,8 +665,8 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
-| **인터넷 민심** | 2026-11-29 통합 민심 (공포·탐욕 27점 `-25p` · X.com 16점 극단적 공포 · 미 23시간 거래·은행 파산·현대차 위기론) | 2026-11-29 | [문서 열기](sentiment/2026/11/29.md) |
-| **찌라시** | 12/6 미 23시간 거래·유나이티드 피델리티 파산·엔비디아 CFO 해임설·증안펀드 20조·WLFI -50% 팩트체크 | 2026-11-29 | [문서 열기](rumors/2026/11/29.md) |
+| **인터넷 민심** | 2026-11-30 통합 민심 (공포·탐욕 39점 `+12p` · 스레드 47점 중립 복귀 · 증안펀드·테슬라 합병설·앤트로픽 논란) | 2026-11-30 | [문서 열기](sentiment/2026/11/30.md) |
+| **찌라시** | 앤트로픽 RSA-2048·사보타주·스페이스X-테슬라 3.4조 합병·GB300 공시·증안펀드·연준 3조 팩트체크 | 2026-11-30 | [문서 열기](rumors/2026/11/30.md) |
 | **주식투자 Q&A** | 'Mark to Swap' 보고서 해설과 증시 전망 (AI 데이터센터 부채·CDS 5.3단계 괴리·2027년 신용 경색) | 2026-11-29 | [문서 열기](questions/2026/11/mark-to-swap-ai-datacenter-debt-and-cds-outlook.md) |
 | **유튜브조사** | 마이클 버리 2026년 11월 전망 (나스닥 풋 청산·일시적 롱 · 현금 25% · 엔비디아 $200 재공매도 예고) | 2026-11-29 | [문서 열기](youtube/michael-burry/2026/11.md) |
 
