@@ -58,7 +58,7 @@
 <a class="kb-nav-card" href="records/2026/trade-track-record/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">투자 트랙레코드</span>
-<span class="kb-nav-card__meta">11.24 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.01 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">실전 체결가·청산 손익 시계열, 포트폴리오 승률·누적 수익률 및 매매 복기</p>
 </a>
@@ -667,10 +667,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **투자 트랙레코드** | 서비스나우 (`NOW`) 44주 보유 현황·평가손익 및 일자별 추이 시세 갱신 | 2026-12-01 | [문서 열기](records/2026/trade-track-record.md) |
 | **하루치 뉴스정리** | 2026-11-30 시황 (필리 반도체 +4.69% vs 10년물 4.935% · 젠슨 황 의회 출석 · 월마트 41배 vs 마이크론 3.2배) | 2026-11-30 | [문서 열기](news/2026/11/30.md) |
 | **인터넷 민심** | 2026-11-30 통합 민심 (공포·탐욕 39점 `+12p` · 스레드 47점 중립 복귀 · 증안펀드·테슬라 합병설·앤트로픽 논란) | 2026-11-30 | [문서 열기](sentiment/2026/11/30.md) |
 | **찌라시** | 앤트로픽 RSA-2048·사보타주·스페이스X-테슬라 3.4조 합병·GB300 공시·증안펀드·연준 3조 팩트체크 | 2026-11-30 | [문서 열기](rumors/2026/11/30.md) |
-| **주식투자 Q&A** | 'Mark to Swap' 보고서 해설과 증시 전망 (AI 데이터센터 부채·CDS 5.3단계 괴리·2027년 신용 경색) | 2026-11-29 | [문서 열기](questions/2026/11/mark-to-swap-ai-datacenter-debt-and-cds-outlook.md) |
 
 ---
 
