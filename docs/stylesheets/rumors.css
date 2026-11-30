@@ -388,6 +388,35 @@
   word-break: keep-all;
 }
 
+.md-typeset .kb-rumors .r-card__list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .kb-rumors .r-card__list li {
+  position: relative;
+  margin: 0;
+  padding-left: 1rem;
+  color: var(--r-ink);
+  font-size: 0.85rem;
+  line-height: 1.68;
+  word-break: keep-all;
+}
+
+.md-typeset .kb-rumors .r-card__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--r-soft);
+}
+
 /* -------------------------------------------------------------------------- */
 /* 4절 팩트 vs 낚시 보드                                                      */
 /* -------------------------------------------------------------------------- */
