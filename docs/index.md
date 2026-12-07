@@ -34,24 +34,24 @@
 </div>
 <p class="kb-nav-card__desc">'Mark to Swap' AI 부채·CDS 해설, JP모건 2027년 경고, TQQQ 전략 검증</p>
 </a>
-<a class="kb-nav-card" href="sentiment/2026/12/03/">
+<a class="kb-nav-card" href="sentiment/2026/12/07/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">인터넷 민심</span>
-<span class="kb-nav-card__meta">12.03 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.07 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">블라인드·X.com·스레드 통합 공포·탐욕 지수, 명예의 전당 및 종목별 민심</p>
 </a>
-<a class="kb-nav-card" href="rumors/2026/12/03/">
+<a class="kb-nav-card" href="rumors/2026/12/07/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">찌라시</span>
-<span class="kb-nav-card__meta">12.03 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.07 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">엔비디아 하원 조사·하이닉스 희망퇴직·증안펀드·테라팹 팩트체크</p>
+<p class="kb-nav-card__desc">23시간 거래 개시·엔비디아 법무부 발언·주식 피해지원금·SK하이닉스 중개 의혹 팩트체크</p>
 </a>
-<a class="kb-nav-card" href="youtube/michael-burry/2026/11/">
+<a class="kb-nav-card" href="youtube/kim-young-ik/2026/12/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">유튜브조사</span>
-<span class="kb-nav-card__meta">11.29 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.07 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">마이클 버리·김영익 교수·스탠리 드러켄밀러 최근 방송·인터뷰 전망 및 원본 링크 정리</p>
 </a>
@@ -72,16 +72,16 @@
 <div class="kb-fg-home" markdown="1">
 <div class="kb-fg-home__head">
 <div class="kb-fg-home__score-wrap">
-<span class="kb-fg-home__score" style="color:#64748b">46</span>
+<span class="kb-fg-home__score" style="color:#ea580c">38</span>
 <span class="kb-fg-home__max">/ 100</span>
-<span class="kb-fg-home__badge" style="color:#64748b">중립</span>
-<span class="kb-fg-home__delta">전일 대비 -6p</span>
+<span class="kb-fg-home__badge" style="color:#ea580c">공포</span>
+<span class="kb-fg-home__delta">전일 대비 -8p</span>
 </div>
-<div class="kb-fg-home__meta"><span>2026.12.03 기준 · 3,113건</span><a class="kb-fg-home__link" href="sentiment/2026/12/03/">상세 리포트 →</a></div>
+<div class="kb-fg-home__meta"><span>2026.12.07 기준 · 3,458건</span><a class="kb-fg-home__link" href="sentiment/2026/12/07/">상세 리포트 →</a></div>
 </div>
 <div class="kb-fg-home__sub">
 <div class="kb-fg-home__zones"><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#dc2626"></span>극단적 공포 0 ~ 24</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#ea580c"></span>공포 25 ~ 44</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#64748b"></span>중립 45 ~ 55</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#16a34a"></span>탐욕 56 ~ 74</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#2563eb"></span>극단적 탐욕 75 ~ 100</span></div>
-<span class="kb-fg-home__sites">블라인드 47 · X.com 41 · 스레드 50</span>
+<span class="kb-fg-home__sites">블라인드 39 · X.com 41 · 스레드 34</span>
 </div>
 
 ```vegalite
@@ -217,6 +217,16 @@
         "delta_str": "-6p",
         "sites_str": "블라인드 47 · X.com 41 · 스레드 50",
         "posts_str": "3,113건"
+      },
+      {
+        "date": "2026-12-07",
+        "date_short": "12/07",
+        "score": 38,
+        "grade": "공포",
+        "grade_color": "#ea580c",
+        "delta_str": "-8p",
+        "sites_str": "블라인드 39 · X.com 41 · 스레드 34",
+        "posts_str": "3,458건"
       }
     ]
   },
@@ -696,10 +706,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
-| **하루치 뉴스정리** | 2026-12-03 시황 (다우 7일 상승 vs 필리 -2.6% · 10년물 5.076% · 시간외 세일즈포스 -10%·스노우플레이크 +8% · 엔비디아 상원 청문회) | 2026-12-03 | [문서 열기](news/2026/12/03.md) |
-| **인터넷 민심** | 2026-12-03 통합 민심 (공포·탐욕 46점 -6p · 엔비디아 칩 반출과 AI 거품 논쟁) | 2026-12-03 | [문서 열기](sentiment/2026/12/03.md) |
-| **찌라시** | 엔비디아 하원 조사·하이닉스 희망퇴직·증안펀드·테라팹 팩트체크 | 2026-12-03 | [문서 열기](rumors/2026/12/03.md) |
-| **하루치 뉴스정리** | 2026-12-02 시황 (필리 +4.7% vs 10년물 5%·레포 SRF 340억 · 시간외 GTLB +27% vs MRVL·CRDO·MDB·OKTA 급락 · 버핏 별세) | 2026-12-02 | [문서 열기](news/2026/12/02.md) |
+| **인터넷 민심** | 2026-12-07 통합 민심 (공포·탐욕 38점 -8p · 미 증시 23시간 개장과 엔비디아 수사 해명에도, 국내 개) | 2026-12-07 | [문서 열기](sentiment/2026/12/07.md) |
+| **찌라시** | 23시간 거래 개시·엔비디아 법무부 발언·주식 피해지원금·SK하이닉스 중개 의혹 팩트체크 | 2026-12-07 | [문서 열기](rumors/2026/12/07.md) |
+| **유튜브조사** | 김영익 교수 12월 발언 (코스피 6,000 안팎 단기 상단 · 미국 선행지수 10월 정점) | 2026-12-07 | [문서 열기](youtube/kim-young-ik/2026/12.md) |
+| **유튜브조사** | 마이클 버리 12월 발언 (CU Universe 60종목 밸류에이션 마스터 랭킹 공개 · 빌드어베어(B) | 2026-12-07 | [문서 열기](youtube/michael-burry/2026/12.md) |
 
 ---
 
