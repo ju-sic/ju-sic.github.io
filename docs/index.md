@@ -13,12 +13,12 @@
 </div>
 <p class="kb-nav-card__desc">일자별 핵심 시장 뉴스 팩트 체크, 금리·매크로 변수 영향도, 시나리오 분석</p>
 </a>
-<a class="kb-nav-card" href="stocks/2026/11/hyundai-motor/">
+<a class="kb-nav-card" href="stocks/2026/12/servicenow/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">종목분석</span>
-<span class="kb-nav-card__meta">11.23 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.08 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">현대차(005380)·세일즈포스(CRM)·서비스나우(NOW) 재무·밸류 정밀 리서치</p>
+<p class="kb-nav-card__desc">서비스나우(NOW)·현대차(005380)·세일즈포스(CRM) 재무·밸류 정밀 리서치</p>
 </a>
 <a class="kb-nav-card" href="oversold/2026/11/20/">
 <div class="kb-nav-card__top">
@@ -58,7 +58,7 @@
 <a class="kb-nav-card" href="records/2026/trade-track-record/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">투자 트랙레코드</span>
-<span class="kb-nav-card__meta">12.01 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.08 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">실전 체결가·청산 손익 시계열, 포트폴리오 승률·누적 수익률 및 매매 복기</p>
 </a>
@@ -714,10 +714,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **투자 트랙레코드** | 서비스나우 (`NOW`) 4차 추가 매수 (44주 @ $83.82 · 총 88주) | 2026-12-08 | [문서 열기](records/2026/trade-track-record.md) |
+| **종목분석** | 서비스나우 (NYSE: `NOW`) 실전 재무 및 가치 분석 ($83.49 · 선발대 진입 · 79.0점) | 2026-12-08 | [문서 열기](stocks/2026/12/servicenow.md) |
 | **하루치 뉴스정리** | 2026-12-08 (필리 반도체 -4.0% · 테슬라 합병 무산 -10.4% · AI CapEx 40% 하향) | 2026-12-08 | [문서 열기](news/2026/12/08.md) |
 | **인터넷 민심** | 2026-12-08 통합 민심 (공포·탐욕 25점 -13p · 엔비디아 10-Q 지연과 테슬라 합병 무산) | 2026-12-08 | [문서 열기](sentiment/2026/12/08.md) |
-| **찌라시** | 엔비디아 10-Q·지분설·테슬라 합병 무산·주식 피해지원금·LG엔솔 랜섬웨어 팩트체크 | 2026-12-08 | [문서 열기](rumors/2026/12/08.md) |
-| **인터넷 민심** | 2026-12-07 통합 민심 (공포·탐욕 38점 -8p · 미 증시 23시간 개장과 엔비디아 수사 해명) | 2026-12-07 | [문서 열기](sentiment/2026/12/07.md) |
 
 ---
 
