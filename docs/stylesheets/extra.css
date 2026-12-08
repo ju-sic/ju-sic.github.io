@@ -2110,6 +2110,7 @@ vegachart:not(.vega-embed) {
  * 11. 홈 시장 일정 달력 (.kb-cal) — 무채색 헤어라인 에디토리얼 그리드
  * ------------------------------------------------------------------------- */
 .md-typeset .kb-cal {
+  container: kb-cal / inline-size;
   margin: 1rem 0 1.6rem;
 }
 
@@ -2145,9 +2146,9 @@ vegachart:not(.vega-embed) {
 .md-typeset .kb-cal__next {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.35rem 1.25rem;
-  padding: 0.48rem 0;
+  align-items: center;
+  gap: 0.4rem 1.15rem;
+  padding: 0.55rem 0;
   border-bottom: 1px solid var(--kb-border-strong);
   font-size: 0.74rem;
   line-height: 1.4;
@@ -2155,8 +2156,8 @@ vegachart:not(.vega-embed) {
 
 .md-typeset .kb-cal__next-item {
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.38rem;
+  align-items: center;
+  gap: 0.4rem;
   color: var(--kb-text);
 }
 
@@ -2165,23 +2166,40 @@ vegachart:not(.vega-embed) {
 }
 
 .md-typeset .kb-cal__dday {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.06rem 0.34rem;
+  border: 1px solid var(--kb-border-strong);
+  border-radius: var(--kb-radius-sm);
+  background: var(--kb-bg-subtle);
   color: var(--kb-text-strong);
+  font-size: 0.68rem;
   font-weight: 700;
+  line-height: 1.25;
   font-variant-numeric: tabular-nums;
 }
 
 .md-typeset .kb-cal__weekdays {
   display: none;
   grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--kb-border);
+  border-inline: 1px solid var(--kb-border);
   border-bottom: 1px solid var(--kb-border-strong);
 }
 
 .md-typeset .kb-cal__weekday {
-  padding: 0.45rem 0.5rem;
+  padding: 0.42rem 0.5rem;
+  background: var(--kb-bg-subtle);
   color: var(--kb-text-muted);
   font-size: 0.72rem;
   font-weight: 600;
   text-align: left;
+}
+
+.md-typeset .kb-cal__weekday:nth-child(6),
+.md-typeset .kb-cal__weekday:nth-child(7) {
+  color: var(--md-default-fg-color--lighter);
 }
 
 .md-typeset .kb-cal__grid {
@@ -2189,26 +2207,38 @@ vegachart:not(.vega-embed) {
   grid-template-columns: minmax(0, 1fr);
 }
 
+.md-typeset .kb-cal__pad {
+  display: none;
+}
+
 .md-typeset .kb-cal__day {
   display: grid;
   grid-template-columns: 76px minmax(0, 1fr);
   align-items: baseline;
   gap: 0.25rem 0.75rem;
-  padding: 0.58rem 0.2rem;
+  padding: 0.62rem 0.25rem;
+  background: var(--kb-bg);
   border-bottom: 1px solid var(--kb-border);
   min-width: 0;
+}
+
+@container kb-cal (inline-size < 38rem) {
+  .md-typeset .kb-cal__day {
+    grid-column: 1 / -1 !important;
+  }
 }
 
 .md-typeset .kb-cal__day--empty {
   display: none;
 }
 
-.md-typeset .kb-cal__day--past {
-  opacity: 0.56;
+/* 과거 날짜는 셀 전체 opacity 대신 내부 텍스트만 낮춰 그리드 헤어라인 농도를 균일하게 유지한다. */
+.md-typeset .kb-cal__day--past .kb-cal__top,
+.md-typeset .kb-cal__day--past .kb-cal__events {
+  opacity: 0.58;
 }
 
 .md-typeset .kb-cal__day--today {
-  opacity: 1;
   background: var(--kb-bg-subtle);
   box-shadow: inset 2.5px 0 0 0 var(--kb-text-strong);
   padding-left: 0.65rem;
@@ -2267,7 +2297,7 @@ vegachart:not(.vega-embed) {
 .md-typeset .kb-cal__events {
   display: flex;
   flex-direction: column;
-  gap: 0.24rem;
+  gap: 0.28rem;
   min-width: 0;
 }
 
@@ -2277,6 +2307,11 @@ vegachart:not(.vega-embed) {
   font-weight: 400;
   line-height: 1.42;
   word-break: keep-all;
+}
+
+.md-typeset .kb-cal__evt + .kb-cal__evt {
+  padding-top: 0.26rem;
+  border-top: 1px dotted var(--kb-border);
 }
 
 .md-typeset .kb-cal__day--past .kb-cal__evt {
@@ -2289,11 +2324,15 @@ vegachart:not(.vega-embed) {
 }
 
 .md-typeset .kb-cal__evt--holiday {
+  padding-left: 0.34rem;
+  border-left: 2px solid var(--kb-sem-danger);
   color: var(--kb-sem-danger);
   font-weight: 600;
 }
 
 .md-typeset .kb-cal__evt--major {
+  padding-left: 0.34rem;
+  border-left: 2px solid var(--kb-text-strong);
   color: var(--kb-text-strong);
   font-weight: 700;
 }
@@ -2314,27 +2353,39 @@ vegachart:not(.vega-embed) {
   text-underline-offset: 2px;
 }
 
-@media screen and (min-width: 48em) {
+/* 컨테이너 너비가 충분할 때만 7열 달력 그리드로 전환한다 (사이드바 유무에 무관). */
+@container kb-cal (inline-size >= 38rem) {
   .md-typeset .kb-cal__weekdays {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) repeat(2, minmax(0, 0.62fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr)) repeat(2, minmax(0, 0.68fr));
   }
 
   .md-typeset .kb-cal__grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr)) repeat(2, minmax(0, 0.62fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr)) repeat(2, minmax(0, 0.68fr));
+    gap: 1px;
+    background: var(--kb-border);
+    border-inline: 1px solid var(--kb-border);
+    border-bottom: 1px solid var(--kb-border);
+  }
+
+  .md-typeset .kb-cal__pad {
+    display: block;
+    min-height: 86px;
+    background: var(--kb-bg-subtle);
   }
 
   .md-typeset .kb-cal__day {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    gap: 0.35rem;
-    min-height: 82px;
-    padding: 0.45rem 0.5rem 0.55rem;
+    gap: 0.38rem;
+    min-height: 86px;
+    padding: 0.48rem 0.52rem 0.58rem;
+    border-bottom: 0;
   }
 
-  .md-typeset .kb-cal__day:not(:nth-child(7n)) {
-    border-right: 1px solid var(--kb-border);
+  .md-typeset .kb-cal__day--wknd {
+    background: var(--kb-bg-subtle);
   }
 
   .md-typeset .kb-cal__day--empty {
@@ -2342,8 +2393,10 @@ vegachart:not(.vega-embed) {
   }
 
   .md-typeset .kb-cal__day--today {
+    background: var(--kb-hover);
     box-shadow: inset 0 2px 0 0 var(--kb-text-strong);
-    padding-left: 0.5rem;
+    padding-left: 0.52rem;
+    padding-right: 0.52rem;
   }
 
   .md-typeset .kb-cal__top {

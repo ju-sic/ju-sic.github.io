@@ -597,7 +597,8 @@
 <span class="kb-cal__weekday">일</span>
 </div>
 <div class="kb-cal__grid">
-<div style="grid-column-start:2" class="kb-cal__day kb-cal__day--past">
+<div class="kb-cal__pad" aria-hidden="true"></div>
+<div class="kb-cal__day kb-cal__day--past">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">11/</span><span class="kb-cal__num">24</span><span class="kb-cal__dow">(화)</span></span></div>
 <div class="kb-cal__events"><span class="kb-cal__evt" title="필라델피아 반도체지수 -7.88% 반락, 헬스케어 +2.95% · 사노피 410억 달러 인수"><a class="kb-cal__link" href="news/2026/11/24/">필리 -7.9%·사노피 410억 딜</a></span><span class="kb-cal__evt" title="델 AI 수주잔고 1,323억 달러·자사주 250억 vs HP 메모리 BOM 40%">델 1,323억 수주·HP 실적</span><span class="kb-cal__evt" title="11월 CB 소비자신뢰 103.3(+11.4p), 상무부 메가스피드 등 7개사 블랙리스트">미 소비신뢰 103.3·7개사 제재</span></div>
 </div>
@@ -703,6 +704,11 @@
 <div class="kb-cal__day kb-cal__day--empty">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">22</span><span class="kb-cal__dow">(화)</span></span></div>
 </div>
+<div class="kb-cal__pad" aria-hidden="true"></div>
+<div class="kb-cal__pad" aria-hidden="true"></div>
+<div class="kb-cal__pad" aria-hidden="true"></div>
+<div class="kb-cal__pad" aria-hidden="true"></div>
+<div class="kb-cal__pad" aria-hidden="true"></div>
 </div>
 </div>
 
