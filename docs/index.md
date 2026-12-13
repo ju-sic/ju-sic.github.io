@@ -58,7 +58,7 @@
 <a class="kb-nav-card" href="records/2026/trade-track-record/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">투자 트랙레코드</span>
-<span class="kb-nav-card__meta">12.08 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.13 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">실전 체결가·청산 손익 시계열, 포트폴리오 승률·누적 수익률 및 매매 복기</p>
 </a>
@@ -730,9 +730,9 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **투자 트랙레코드** | 서비스나우 (`NOW`) 5차 추가 매수 (56주 @ $76.17 · 총 144주) | 2026-12-13 | [문서 열기](records/2026/trade-track-record.md) |
 | **인터넷 민심** | 2026-12-13 통합 민심 (공포·탐욕 31점 +6p · 공포 31점으로 6p 반등했지만, 레버리지 손실 고백과 현) | 2026-12-13 | [문서 열기](sentiment/2026/12/13.md) |
 | **찌라시** | SK하이닉스 증설 취소설·미국 은행 자본규제·나스닥100 리밸런싱·미 2Y-5Y 금리 역전 팩트체크 | 2026-12-13 | [문서 열기](rumors/2026/12/13.md) |
-| **투자 트랙레코드** | 서비스나우 (`NOW`) 4차 추가 매수 (44주 @ $83.82 · 총 88주) | 2026-12-08 | [문서 열기](records/2026/trade-track-record.md) |
 | **종목분석** | 서비스나우 (NYSE: `NOW`) 실전 재무 및 가치 분석 ($83.49 · 선발대 진입 · 79.0점) | 2026-12-08 | [문서 열기](stocks/2026/12/servicenow.md) |
 
 ---
