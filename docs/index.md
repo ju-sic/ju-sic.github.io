@@ -34,19 +34,19 @@
 </div>
 <p class="kb-nav-card__desc">'Mark to Swap' AI 부채·CDS 해설, JP모건 2027년 경고, TQQQ 전략 검증</p>
 </a>
-<a class="kb-nav-card" href="sentiment/2026/12/13/">
+<a class="kb-nav-card" href="sentiment/2026/12/14/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">인터넷 민심</span>
-<span class="kb-nav-card__meta">12.13 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.14 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">블라인드·X.com·스레드 통합 공포·탐욕 지수, 명예의 전당 및 종목별 민심</p>
 </a>
-<a class="kb-nav-card" href="rumors/2026/12/13/">
+<a class="kb-nav-card" href="rumors/2026/12/14/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">찌라시</span>
-<span class="kb-nav-card__meta">12.13 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.14 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">SK하이닉스 증설 취소설·미국 은행 자본규제·나스닥100 리밸런싱·미 2Y-5Y 금리 역전 팩트체크</p>
+<p class="kb-nav-card__desc">MS 부산 데이터센터·엔비디아 151달러·매출 75%·SK하이닉스 증설 취소설·설 연휴 지역화폐 팩트체크</p>
 </a>
 <a class="kb-nav-card" href="youtube/kim-young-ik/2026/12/">
 <div class="kb-nav-card__top">
@@ -72,16 +72,16 @@
 <div class="kb-fg-home" markdown="1">
 <div class="kb-fg-home__head">
 <div class="kb-fg-home__score-wrap">
-<span class="kb-fg-home__score" style="color:#ea580c">31</span>
+<span class="kb-fg-home__score" style="color:#ea580c">39</span>
 <span class="kb-fg-home__max">/ 100</span>
 <span class="kb-fg-home__badge" style="color:#ea580c">공포</span>
-<span class="kb-fg-home__delta">전일 대비 +6p</span>
+<span class="kb-fg-home__delta">전일 대비 +8p</span>
 </div>
-<div class="kb-fg-home__meta"><span>2026.12.13 기준 · 1,674건</span><a class="kb-fg-home__link" href="sentiment/2026/12/13/">상세 리포트 →</a></div>
+<div class="kb-fg-home__meta"><span>2026.12.14 기준 · 2,363건</span><a class="kb-fg-home__link" href="sentiment/2026/12/14/">상세 리포트 →</a></div>
 </div>
 <div class="kb-fg-home__sub">
 <div class="kb-fg-home__zones"><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#dc2626"></span>극단적 공포 0 ~ 24</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#ea580c"></span>공포 25 ~ 44</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#64748b"></span>중립 45 ~ 55</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#16a34a"></span>탐욕 56 ~ 74</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#2563eb"></span>극단적 탐욕 75 ~ 100</span></div>
-<span class="kb-fg-home__sites">블라인드 33 · X.com 26 · 스레드 33</span>
+<span class="kb-fg-home__sites">블라인드 37 · X.com 38 · 스레드 43</span>
 </div>
 
 ```vegalite
@@ -247,6 +247,16 @@
         "delta_str": "+6p",
         "sites_str": "블라인드 33 · X.com 26 · 스레드 33",
         "posts_str": "1,674건"
+      },
+      {
+        "date": "2026-12-14",
+        "date_short": "12/14",
+        "score": 39,
+        "grade": "공포",
+        "grade_color": "#ea580c",
+        "delta_str": "+8p",
+        "sites_str": "블라인드 37 · X.com 38 · 스레드 43",
+        "posts_str": "2,363건"
       }
     ]
   },
@@ -730,10 +740,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **인터넷 민심** | 2026-12-14 통합 민심 (공포·탐욕 39점 +8p · 공포지수 39점으로 8p 반등했지만, 블라인드엔 1억) | 2026-12-14 | [문서 열기](sentiment/2026/12/14.md) |
+| **찌라시** | MS 부산 데이터센터·엔비디아 151달러·매출 75%·SK하이닉스 증설 취소설·설 연휴 지역화폐 팩트체크 | 2026-12-14 | [문서 열기](rumors/2026/12/14.md) |
 | **하루치 뉴스정리** | 유가 6% 급락에도 반등 0.28% · 러셀 가치주 +20% vs 성장주 -10.5% · 1월 FOMC 82.7% | 2026-12-14 | [문서 열기](news/2026/12/14.md) |
 | **투자 트랙레코드** | 서비스나우 (`NOW`) 5차 추가 매수 (56주 @ $76.17 · 총 144주) | 2026-12-13 | [문서 열기](records/2026/trade-track-record.md) |
-| **인터넷 민심** | 2026-12-13 통합 민심 (공포·탐욕 31점 +6p · 공포 31점으로 6p 반등했지만, 레버리지 손실 고백과 현) | 2026-12-13 | [문서 열기](sentiment/2026/12/13.md) |
-| **찌라시** | SK하이닉스 증설 취소설·미국 은행 자본규제·나스닥100 리밸런싱·미 2Y-5Y 금리 역전 팩트체크 | 2026-12-13 | [문서 열기](rumors/2026/12/13.md) |
 
 ---
 
