@@ -6,10 +6,10 @@
 ## 메뉴 바로가기
 
 <div class="kb-nav-grid" aria-label="카테고리별 최신 리포트 바로가기">
-<a class="kb-nav-card kb-nav-card--lead" href="news/2026/12/14/">
+<a class="kb-nav-card kb-nav-card--lead" href="news/2026/12/15/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">하루치 뉴스정리</span>
-<span class="kb-nav-card__meta">12.14 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.15 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">일자별 핵심 시장 뉴스 팩트 체크, 금리·매크로 변수 영향도, 시나리오 분석</p>
 </a>
@@ -34,19 +34,19 @@
 </div>
 <p class="kb-nav-card__desc">'Mark to Swap' AI 부채·CDS 해설, JP모건 2027년 경고, TQQQ 전략 검증</p>
 </a>
-<a class="kb-nav-card" href="sentiment/2026/12/14/">
+<a class="kb-nav-card" href="sentiment/2026/12/15/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">인터넷 민심</span>
-<span class="kb-nav-card__meta">12.14 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.15 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">블라인드·X.com·스레드 통합 공포·탐욕 지수, 명예의 전당 및 종목별 민심</p>
 </a>
-<a class="kb-nav-card" href="rumors/2026/12/14/">
+<a class="kb-nav-card" href="rumors/2026/12/15/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">찌라시</span>
-<span class="kb-nav-card__meta">12.14 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.15 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">MS 부산 데이터센터·엔비디아 151달러·매출 75%·SK하이닉스 증설 취소설·설 연휴 지역화폐 팩트체크</p>
+<p class="kb-nav-card__desc">연준 42억 달러·오라클 실적·SK하이닉스 일본 공장·반도체 국민배당 팩트체크</p>
 </a>
 <a class="kb-nav-card" href="youtube/kim-young-ik/2026/12/">
 <div class="kb-nav-card__top">
@@ -72,16 +72,16 @@
 <div class="kb-fg-home" markdown="1">
 <div class="kb-fg-home__head">
 <div class="kb-fg-home__score-wrap">
-<span class="kb-fg-home__score" style="color:#ea580c">39</span>
+<span class="kb-fg-home__score" style="color:#ea580c">37</span>
 <span class="kb-fg-home__max">/ 100</span>
 <span class="kb-fg-home__badge" style="color:#ea580c">공포</span>
-<span class="kb-fg-home__delta">전일 대비 +8p</span>
+<span class="kb-fg-home__delta">전일 대비 -2p</span>
 </div>
-<div class="kb-fg-home__meta"><span>2026.12.14 기준 · 2,363건</span><a class="kb-fg-home__link" href="sentiment/2026/12/14/">상세 리포트 →</a></div>
+<div class="kb-fg-home__meta"><span>2026.12.15 기준 · 2,033건</span><a class="kb-fg-home__link" href="sentiment/2026/12/15/">상세 리포트 →</a></div>
 </div>
 <div class="kb-fg-home__sub">
 <div class="kb-fg-home__zones"><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#dc2626"></span>극단적 공포 0 ~ 24</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#ea580c"></span>공포 25 ~ 44</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#64748b"></span>중립 45 ~ 55</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#16a34a"></span>탐욕 56 ~ 74</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#2563eb"></span>극단적 탐욕 75 ~ 100</span></div>
-<span class="kb-fg-home__sites">블라인드 37 · X.com 38 · 스레드 43</span>
+<span class="kb-fg-home__sites">블라인드 43 · X.com 28 · 스레드 40</span>
 </div>
 
 ```vegalite
@@ -257,6 +257,16 @@
         "delta_str": "+8p",
         "sites_str": "블라인드 37 · X.com 38 · 스레드 43",
         "posts_str": "2,363건"
+      },
+      {
+        "date": "2026-12-15",
+        "date_short": "12/15",
+        "score": 37,
+        "grade": "공포",
+        "grade_color": "#ea580c",
+        "delta_str": "-2p",
+        "sites_str": "블라인드 43 · X.com 28 · 스레드 40",
+        "posts_str": "2,033건"
       }
     ]
   },
@@ -595,17 +605,17 @@
 
 ## 주요 시장 일정 (과거 2주 ~ 향후 2주)
 
-업데이트일(**2026-12-14**) 기준으로 직전 2주와 향후 2주의 주요 일정입니다. 미국 일정은 현지 날짜로 표시합니다.
+업데이트일(**2026-12-15**) 기준으로 직전 2주와 향후 2주의 주요 일정입니다. 미국 일정은 현지 날짜로 표시합니다.
 
-<div class="kb-cal" aria-label="2026년 11월 30일 ~ 12월 28일 시장 주요 일정 달력">
+<div class="kb-cal" aria-label="2026년 12월 1일 ~ 12월 29일 시장 주요 일정 달력">
 <div class="kb-cal__head">
-<span class="kb-cal__range">2026.11.30 ~ 12.28</span>
-<span class="kb-cal__meta">기준일 12.14 · <span class="kb-cal__meta-holiday">휴장·조기폐장</span> · <strong>핵심 분수령</strong></span>
+<span class="kb-cal__range">2026.12.01 ~ 12.29</span>
+<span class="kb-cal__meta">기준일 12.15 · <span class="kb-cal__meta-holiday">휴장·조기폐장</span> · <strong>핵심 분수령</strong></span>
 </div>
 <div class="kb-cal__next" aria-label="임박한 주요 시장 분수령">
-<span class="kb-cal__next-item" title="OPEC 월간 원유 보고서 · 마이애미 G20 정상회의 · 연준 쿡 이사 백악관 해임 청문회(불참 통보)"><span class="kb-cal__dday">D-day</span> 12/14 OPEC 보고서·G20</span>
-<span class="kb-cal__next-item" title="미 국채 3·6개월 입찰 · 일본 4분기 단칸 대기업 제조업지수 · 10월 산업생산"><span class="kb-cal__dday">D-1</span> 12/15 미 국채 입찰·일 단칸</span>
-<span class="kb-cal__next-item" title="일본은행(BOJ) 기준금리 결정 및 총재 기자회견 · 달러-엔 161엔대 변동성 주목"><span class="kb-cal__dday">D-4</span> 12/18 일본은행 금리 결정</span>
+<span class="kb-cal__next-item" title="미 11월 PPI(22:30 KST) · 앤트로픽 3억 주 보호예수 해제 · 신현송 한은 총재 설명회 · 미 국채 3·6개월 입찰"><span class="kb-cal__dday">D-day</span> 12/15 미 PPI·앤트로픽 락업해제</span>
+<span class="kb-cal__next-item" title="마이크론(MU) FY27 1Q 실적 발표 · 일본은행 금융정책결정회의 첫날"><span class="kb-cal__dday">D-2</span> 12/17 마이크론 실적·BOJ 첫날</span>
+<span class="kb-cal__next-item" title="일본은행(BOJ) 기준금리 결정 및 총재 기자회견 · 달러-엔 161엔대 변동성 주목"><span class="kb-cal__dday">D-3</span> 12/18 일본은행 금리 결정</span>
 </div>
 <div class="kb-cal__weekdays" aria-hidden="true">
 <span class="kb-cal__weekday">월</span>
@@ -617,10 +627,7 @@
 <span class="kb-cal__weekday">일</span>
 </div>
 <div class="kb-cal__grid">
-<div class="kb-cal__day kb-cal__day--past">
-<div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">11/</span><span class="kb-cal__num">30</span><span class="kb-cal__dow">(월)</span></span></div>
-<div class="kb-cal__events"><span class="kb-cal__evt kb-cal__evt--major" title="MSCI 리밸런싱·증안펀드 납입 개시(코스피 +6.21% · 외인 합산 3.15조 순매수) · 시카고 PMI 57.4"><a class="kb-cal__link" href="news/2026/11/30/">코스피 +6.2%·MSCI·시카고 PMI</a></span><span class="kb-cal__evt" title="앤트로픽 +15.86%(사전학습 6주 연기) · 알파벳 +7.35% · 필리 반도체 +2.74%">앤트로픽 +15.9%·필리 +2.7%</span></div>
-</div>
+<div class="kb-cal__pad" aria-hidden="true"></div>
 <div class="kb-cal__day kb-cal__day--past">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix kb-cal__m-prefix--keep">12/</span><span class="kb-cal__num">1</span><span class="kb-cal__dow">(화)</span></span></div>
 <div class="kb-cal__events"><span class="kb-cal__evt kb-cal__evt--major" title="필리 반도체 +4.71% · 미 10년물 5% 돌파 · 젠슨 황 하원 증언 · 버핏 별세"><a class="kb-cal__link" href="news/2026/12/01/">필리 +4.7%·10년물 5%·버핏 별세</a></span><span class="kb-cal__evt" title="한 11월 수출 1,216억 최대 · 시간외 GTLB +27% vs MRVL·CRDO·MDB·OKTA 급락">한 수출 최대·MRVL/GTLB 실적</span></div>
@@ -672,20 +679,20 @@
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">13</span><span class="kb-cal__dow">(일)</span></span></div>
 <div class="kb-cal__events"><span class="kb-cal__evt" title="세일러 7주 연속 BTC 추매 시사 · 4분기 STRC 우선주 20.2억 달러 바이백">스트래티지 우선주 20억 바이백</span></div>
 </div>
-<div class="kb-cal__day kb-cal__day--today" aria-current="date">
-<div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">14</span><span class="kb-cal__dow">(월)</span></span><span class="kb-cal__today-badge">오늘</span></div>
-<div class="kb-cal__events"><span class="kb-cal__evt kb-cal__evt--major" title="유가 6% 급락에도 S&amp;P +0.28% · 러셀 가치 vs 성장 30.5%p 격차 · 1월 FOMC 82.7%"><a class="kb-cal__link" href="news/2026/12/14/">유가 -6%·가치주 대반란</a></span><span class="kb-cal__evt" title="OPEC 월간 원유 보고서 · 마이애미 G20 정상회의 · 쿡 이사 해임 청문회(불참)">OPEC 보고서·G20·쿡 청문회</span></div>
+<div class="kb-cal__day kb-cal__day--past">
+<div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">14</span><span class="kb-cal__dow">(월)</span></span></div>
+<div class="kb-cal__events"><span class="kb-cal__evt kb-cal__evt--major" title="필리 반도체 -3.07% · 엔비디아 19개월 최저 · 장후 오라클 OCI +146%·시간외 반등"><a class="kb-cal__link" href="news/2026/12/14/">유가 -6%·가치주 대반란</a></span><span class="kb-cal__evt" title="마이애미 G20 정상회의 · 달러인덱스 105.913 · 스텔란티스 -8.08%">G20·DXY 105.9·STLA -8.1%</span></div>
 </div>
-<div class="kb-cal__day">
-<div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">15</span><span class="kb-cal__dow">(화)</span></span></div>
-<div class="kb-cal__events"><span class="kb-cal__evt" title="미국 국채 3개월·6개월 입찰 · 일본 4분기 단칸 대기업 제조업지수 및 10월 산업생산">미 국채 입찰·일 단칸지수</span></div>
+<div class="kb-cal__day kb-cal__day--today" aria-current="date">
+<div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">15</span><span class="kb-cal__dow">(화)</span></span><span class="kb-cal__today-badge">오늘</span></div>
+<div class="kb-cal__events"><span class="kb-cal__evt kb-cal__evt--major" title="엔비디아 19개월 최저 vs 오라클 시간외 반등 · 미 11월 PPI(22:30) · 앤트로픽 3억 주 보호예수 해제"><a class="kb-cal__link" href="news/2026/12/15/">오라클 반등·미 PPI·ANT 락업</a></span><span class="kb-cal__evt" title="신현송 한은 총재 물가설명회 · 11월 금통위 의사록 · 미 국채 3·6개월 입찰">한은 총재 설명회·미 국채 입찰</span></div>
 </div>
 <div class="kb-cal__day kb-cal__day--empty">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">16</span><span class="kb-cal__dow">(수)</span></span></div>
 </div>
 <div class="kb-cal__day">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">17</span><span class="kb-cal__dow">(목)</span></span></div>
-<div class="kb-cal__events"><span class="kb-cal__evt" title="17 ~ 18일 일본은행 금융정책결정회의 · 달러-엔 161엔대 속 금리 경로 주목">일본은행 회의 첫날</span></div>
+<div class="kb-cal__events"><span class="kb-cal__evt kb-cal__evt--major" title="마이크론(MU) FY27 1Q 실적 발표 · 일본은행 회의 첫날 · SK하이닉스 조회공시 재공시">마이크론 실적·BOJ 회의 첫날</span></div>
 </div>
 <div class="kb-cal__day">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">18</span><span class="kb-cal__dow">(금)</span></span></div>
@@ -723,7 +730,9 @@
 <div class="kb-cal__day kb-cal__day--empty">
 <div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">28</span><span class="kb-cal__dow">(월)</span></span></div>
 </div>
-<div class="kb-cal__pad" aria-hidden="true"></div>
+<div class="kb-cal__day kb-cal__day--empty">
+<div class="kb-cal__top"><span class="kb-cal__date"><span class="kb-cal__m-prefix">12/</span><span class="kb-cal__num">29</span><span class="kb-cal__dow">(화)</span></span></div>
+</div>
 <div class="kb-cal__pad" aria-hidden="true"></div>
 <div class="kb-cal__pad" aria-hidden="true"></div>
 <div class="kb-cal__pad" aria-hidden="true"></div>
@@ -740,10 +749,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **하루치 뉴스정리** | 2026-12-15 시황·핵심 팩트 (엔비디아 19개월 최저 vs 오라클 시간외 반등 · 11월 PPI 대기) | 2026-12-15 | [문서 열기](news/2026/12/15.md) |
+| **인터넷 민심** | 2026-12-15 통합 민심 (공포·탐욕 37점 -2p · 반도체 호황론과 자금 병목 공포가 정면 충돌했다) | 2026-12-15 | [문서 열기](sentiment/2026/12/15.md) |
+| **찌라시** | 연준 42억 달러·오라클 실적·SK하이닉스 일본 공장·반도체 국민배당 팩트체크 | 2026-12-15 | [문서 열기](rumors/2026/12/15.md) |
 | **인터넷 민심** | 2026-12-14 통합 민심 (공포·탐욕 39점 +8p · 공포지수 39점으로 8p 반등했지만, 블라인드엔 1억) | 2026-12-14 | [문서 열기](sentiment/2026/12/14.md) |
-| **찌라시** | MS 부산 데이터센터·엔비디아 151달러·매출 75%·SK하이닉스 증설 취소설·설 연휴 지역화폐 팩트체크 | 2026-12-14 | [문서 열기](rumors/2026/12/14.md) |
-| **하루치 뉴스정리** | 유가 6% 급락에도 반등 0.28% · 러셀 가치주 +20% vs 성장주 -10.5% · 1월 FOMC 82.7% | 2026-12-14 | [문서 열기](news/2026/12/14.md) |
-| **투자 트랙레코드** | 서비스나우 (`NOW`) 5차 추가 매수 (56주 @ $76.17 · 총 144주) | 2026-12-13 | [문서 열기](records/2026/trade-track-record.md) |
 
 ---
 
