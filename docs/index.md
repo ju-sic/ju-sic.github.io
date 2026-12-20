@@ -34,19 +34,19 @@
 </div>
 <p class="kb-nav-card__desc">'Mark to Swap' AI 부채·CDS 해설, JP모건 2027년 경고, TQQQ 전략 검증</p>
 </a>
-<a class="kb-nav-card" href="sentiment/2026/12/16/">
+<a class="kb-nav-card" href="sentiment/2026/12/20/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">인터넷 민심</span>
-<span class="kb-nav-card__meta">12.16 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.20 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">블라인드·X.com·스레드 통합 공포·탐욕 지수, 명예의 전당 및 종목별 민심</p>
 </a>
-<a class="kb-nav-card" href="rumors/2026/12/16/">
+<a class="kb-nav-card" href="rumors/2026/12/20/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">찌라시</span>
-<span class="kb-nav-card__meta">12.16 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.20 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
-<p class="kb-nav-card__desc">엔비디아 외상·청문회·테슬라 FSD 39개국·미국 은행주·데드크로스·호주 금 매각 팩트체크</p>
+<p class="kb-nav-card__desc">앤트로픽·엔비디아·스트레티지·하이일드·FSOC 팩트체크</p>
 </a>
 <a class="kb-nav-card" href="youtube/kim-young-ik/2026/12/">
 <div class="kb-nav-card__top">
@@ -58,7 +58,7 @@
 <a class="kb-nav-card" href="records/2026/trade-track-record/">
 <div class="kb-nav-card__top">
 <span class="kb-nav-card__title">투자 트랙레코드</span>
-<span class="kb-nav-card__meta">12.13 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
+<span class="kb-nav-card__meta">12.20 <span class="kb-nav-card__arrow" aria-hidden="true">→</span></span>
 </div>
 <p class="kb-nav-card__desc">실전 체결가·청산 손익 시계열, 포트폴리오 승률·누적 수익률 및 매매 복기</p>
 </a>
@@ -72,16 +72,16 @@
 <div class="kb-fg-home" markdown="1">
 <div class="kb-fg-home__head">
 <div class="kb-fg-home__score-wrap">
-<span class="kb-fg-home__score" style="color:#ea580c">27</span>
+<span class="kb-fg-home__score" style="color:#ea580c">41</span>
 <span class="kb-fg-home__max">/ 100</span>
 <span class="kb-fg-home__badge" style="color:#ea580c">공포</span>
-<span class="kb-fg-home__delta">전일 대비 -10p</span>
+<span class="kb-fg-home__delta">전일 대비 +14p</span>
 </div>
-<div class="kb-fg-home__meta"><span>2026.12.16 기준 · 2,779건</span><a class="kb-fg-home__link" href="sentiment/2026/12/16/">상세 리포트 →</a></div>
+<div class="kb-fg-home__meta"><span>2026.12.20 기준 · 1,723건</span><a class="kb-fg-home__link" href="sentiment/2026/12/20/">상세 리포트 →</a></div>
 </div>
 <div class="kb-fg-home__sub">
 <div class="kb-fg-home__zones"><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#dc2626"></span>극단적 공포 0 ~ 24</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#ea580c"></span>공포 25 ~ 44</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#64748b"></span>중립 45 ~ 55</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#16a34a"></span>탐욕 56 ~ 74</span><span class="kb-fg-home__zone"><span class="kb-fg-home__dot" style="background:#2563eb"></span>극단적 탐욕 75 ~ 100</span></div>
-<span class="kb-fg-home__sites">블라인드 34 · X.com 19 · 스레드 28</span>
+<span class="kb-fg-home__sites">블라인드 28 · X.com 46 · 스레드 49</span>
 </div>
 
 ```vegalite
@@ -277,6 +277,16 @@
         "delta_str": "-10p",
         "sites_str": "블라인드 34 · X.com 19 · 스레드 28",
         "posts_str": "2,779건"
+      },
+      {
+        "date": "2026-12-20",
+        "date_short": "12/20",
+        "score": 41,
+        "grade": "공포",
+        "grade_color": "#ea580c",
+        "delta_str": "+14p",
+        "sites_str": "블라인드 28 · X.com 46 · 스레드 49",
+        "posts_str": "1,723건"
       }
     ]
   },
@@ -759,10 +769,10 @@
 
 | 분류 | 대상 / 티커 | 작성일 | 바로가기 |
 | :--- | :--- | :--- | :--- |
+| **투자 트랙레코드** | KODEX 머니마켓액티브 (488770) | 2026-12-20 | [문서 열기](records/2026/trade-track-record.md) |
+| **인터넷 민심** | 2026-12-20 통합 민심 (공포·탐욕 41점 +14p · X) | 2026-12-20 | [문서 열기](sentiment/2026/12/20.md) |
+| **찌라시** | 앤트로픽·엔비디아·스트레티지·하이일드·FSOC 팩트체크 | 2026-12-20 | [문서 열기](rumors/2026/12/20.md) |
 | **하루치 뉴스정리** | 2026-12-16 시황·핵심 팩트 (오라클 +9.86% vs 엔비디아 반토막 · 근원 PPI +0.4%·윌리엄스 추가 긴축) | 2026-12-16 | [문서 열기](news/2026/12/16.md) |
-| **인터넷 민심** | 2026-12-16 통합 민심 (공포·탐욕 27점 -10p · 지수 27점 공포 속 엔비디아 반토막과 코스피 5,000선) | 2026-12-16 | [문서 열기](sentiment/2026/12/16.md) |
-| **찌라시** | 엔비디아 외상·청문회·테슬라 FSD 39개국·미국 은행주·데드크로스·호주 금 매각 팩트체크 | 2026-12-16 | [문서 열기](rumors/2026/12/16.md) |
-| **하루치 뉴스정리** | 2026-12-15 시황·핵심 팩트 (엔비디아 19개월 최저 vs 오라클 시간외 반등 · 11월 PPI 대기) | 2026-12-15 | [문서 열기](news/2026/12/15.md) |
 
 ---
 

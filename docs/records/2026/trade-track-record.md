@@ -1,6 +1,6 @@
 # 실전 매매일지 및 포트폴리오 트랙레코드
 
-- **업데이트** : 2026-12-13(일) 22:14
+- **업데이트** : 2026-12-20(일) 20:07
 
 
 ## 일자별 총 평가금액 추이 (최근 3개월)
@@ -8,8 +8,8 @@
 <div class="kb-portfolio-metrics">
   <div class="kb-portfolio-metric-card">
     <span class="label">현재 총 평가금액</span>
-    <span class="value">약 14,400,000원</span>
-    <span class="sub">원금 약 16,070,000원 · 평가손익 -1,670,000원 (-10.41%)</span>
+    <span class="value">약 15,727,000원</span>
+    <span class="sub">원금 약 16,665,000원 · 평가손익 -938,000원 (-5.63%)</span>
   </div>
   <div class="kb-portfolio-metric-card">
     <span class="label">최근 3개월 최고 평가금액</span>
@@ -18,13 +18,13 @@
   </div>
   <div class="kb-portfolio-metric-card">
     <span class="label">현재 보유 포지션</span>
-    <span class="value">총 1개 종목</span>
-    <span class="sub">서비스나우 (100.0%)</span>
+    <span class="value">총 2개 종목</span>
+    <span class="sub">서비스나우 (98.2%) · KODEX 머니마켓액티브 (1.8%)</span>
   </div>
   <div class="kb-portfolio-metric-card">
     <span class="label">최근 3개월 누적 실현손익</span>
-    <span class="value">+6,406,436원</span>
-    <span class="sub">총 43건 청산 (익절 39건 · 손절 4건 · 승률 90.7%)</span>
+    <span class="value">+6,407,099원</span>
+    <span class="sub">총 46건 청산 (익절 42건 · 손절 4건 · 승률 91.3%)</span>
   </div>
 </div>
 
@@ -37,11 +37,6 @@
   "padding": {"top": 18, "bottom": 10, "left": 14, "right": 28},
   "data": {
     "values": [
-      {"date": "2026-09-14", "date_label": "2026-09-14 (월)", "cost_krw": 7567000, "eval_krw": 7608000, "cost_str": "약 7,567,000원 ($5,624.88)", "eval_str": "약 7,608,000원 ($5,655.24)", "pnl_str": "+41,000원 (+0.54%)", "status": "평가 수익", "note": "WDC 1차 선발대 진입 (4종목)", "pin": ""},
-      {"date": "2026-09-15", "date_label": "2026-09-15 (화)", "cost_krw": 10000000, "eval_krw": 9866000, "cost_str": "약 10,000,000원 ($7,389.00)", "eval_str": "약 9,866,000원 ($7,289.84)", "pnl_str": "-134,000원 (-1.34%)", "status": "평가 손실", "note": "ZS 전량 익절(+17.02%) · AVGO 추매 · AMAT 진입", "pin": ""},
-      {"date": "2026-09-16", "date_label": "2026-09-16 (수)", "cost_krw": 12923000, "eval_krw": 12624000, "cost_str": "약 12,923,000원 ($9,426.66)", "eval_str": "약 12,624,000원 ($9,208.30)", "pnl_str": "-299,000원 (-2.32%)", "status": "평가 손실", "note": "AVGO 3차 추가 매수 (4종목)", "pin": "1,262만"},
-      {"date": "2026-09-18", "date_label": "2026-09-18 (금)", "cost_krw": 15167000, "eval_krw": 15014000, "cost_str": "약 15,167,000원 ($10,990.66)", "eval_str": "약 15,014,000원 ($10,879.80)", "pnl_str": "-153,000원 (-1.01%)", "status": "평가 손실", "note": "AGX 1차 선발대 진입 (5종목)", "pin": ""},
-      {"date": "2026-09-19", "date_label": "2026-09-19 (토)", "cost_krw": 15233000, "eval_krw": 15537000, "cost_str": "약 15,233,000원 ($10,990.66)", "eval_str": "약 15,537,000원 ($11,210.14)", "pnl_str": "+304,000원 (+2.00%)", "status": "평가 수익", "note": "5종목 보유 유지 (평가 수익 전환)", "pin": ""},
       {"date": "2026-09-22", "date_label": "2026-09-22 (화)", "cost_krw": 18375000, "eval_krw": 18851000, "cost_str": "약 18,375,000원 ($13,532.58)", "eval_str": "약 18,851,000원 ($13,883.08)", "pnl_str": "+476,000원 (+2.59%)", "status": "평가 수익", "note": "UNH·ETSY 1차 선발대 진입 (7종목)", "pin": ""},
       {"date": "2026-09-23", "date_label": "2026-09-23 (수)", "cost_krw": 18340000, "eval_krw": 18948000, "cost_str": "약 18,340,000원 ($13,532.58)", "eval_str": "약 18,948,000원 ($13,980.92)", "pnl_str": "+608,000원 (+3.31%)", "status": "평가 수익", "note": "7종목 보유 유지", "pin": ""},
       {"date": "2026-09-24", "date_label": "2026-09-24 (목)", "cost_krw": 18530000, "eval_krw": 18992000, "cost_str": "약 18,530,000원 ($13,532.58)", "eval_str": "약 18,992,000원 ($13,870.30)", "pnl_str": "+462,000원 (+2.50%)", "status": "평가 수익", "note": "7종목 보유 유지 (9월 평가액 고점)", "pin": "1,899만"},
@@ -89,7 +84,9 @@
       {"date": "2026-11-28", "date_label": "2026-11-28 (토)", "cost_krw": 5630000, "eval_krw": 5490000, "cost_str": "약 5,630,000원 ($4,189.26)", "eval_str": "약 5,490,000원 ($4,083.20)", "pnl_str": "-140,000원 (-2.53%)", "status": "평가 손실", "note": "NOW 1종목 보유 유지 (44주)", "pin": ""},
       {"date": "2026-12-01", "date_label": "2026-12-01 (화)", "cost_krw": 5550000, "eval_krw": 5290000, "cost_str": "약 5,550,000원 ($4,189.26)", "eval_str": "약 5,290,000원 ($3,989.92)", "pnl_str": "-260,000원 (-4.76%)", "status": "평가 손실", "note": "NOW 1종목 보유 유지 (44주 · 시세·환율 갱신)", "pin": ""},
       {"date": "2026-12-08", "date_label": "2026-12-08 (화)", "cost_krw": 10390000, "eval_krw": 9700000, "cost_str": "약 10,390,000원 ($7,877.34)", "eval_str": "약 9,700,000원 ($7,347.12)", "pnl_str": "-690,000원 (-6.73%)", "status": "평가 손실", "note": "NOW 4차 추가 매수 44주 (총 88주 · 1종목)", "pin": ""},
-      {"date": "2026-12-12", "date_label": "2026-12-12 (토)", "cost_krw": 16070000, "eval_krw": 14400000, "cost_str": "약 16,070,000원 ($12,142.86)", "eval_str": "약 14,400,000원 ($10,879.20)", "pnl_str": "-1,670,000원 (-10.41%)", "status": "평가 손실", "note": "NOW 5차 추가 매수 56주 (총 144주 · 1종목)", "pin": "1,440만(현재)"}
+      {"date": "2026-12-12", "date_label": "2026-12-12 (토)", "cost_krw": 16070000, "eval_krw": 14400000, "cost_str": "약 16,070,000원 ($12,142.86)", "eval_str": "약 14,400,000원 ($10,879.20)", "pnl_str": "-1,670,000원 (-10.41%)", "status": "평가 손실", "note": "NOW 5차 추가 매수 56주 (총 144주 · 1종목)", "pin": ""},
+      {"date": "2026-12-17", "date_label": "2026-12-17 (목)", "cost_krw": 20747000, "eval_krw": 19736000, "cost_str": "약 20,747,000원", "eval_str": "약 19,736,000원", "pnl_str": "-1,010,000원 (-4.87%)", "status": "평가 손실", "note": "KODEX 머니마켓액티브 1차 자동매수 42주 (2종목)", "pin": ""},
+      {"date": "2026-12-18", "date_label": "2026-12-18 (금)", "cost_krw": 16665000, "eval_krw": 15727000, "cost_str": "약 16,665,000원", "eval_str": "약 15,727,000원", "pnl_str": "-938,000원 (-5.63%)", "status": "평가 손실", "note": "KODEX 머니마켓액티브 39주 자동 분할매도 (잔여 3주 · 2종목)", "pin": "1,573만(현재)"}
     ]
   },
   "layer": [
@@ -106,7 +103,7 @@
         "x": {
           "field": "date",
           "type": "temporal",
-          "scale": {"domain": ["2026-09-13", "2026-12-13"]},
+          "scale": {"domain": ["2026-09-21", "2026-12-19"]},
           "axis": {
             "title": null,
             "format": "%m/%d",
@@ -219,6 +216,96 @@
 ## 시계열 매매 타임라인
 
 <div class="kb-timeline">
+  <div class="kb-timeline-item">
+    <div class="kb-timeline-marker kb-timeline-marker--sell"></div>
+    <div class="kb-timeline-header">
+      <span class="kb-timeline-date">2026-12-18 (금)</span>
+      <span class="kb-badge kb-badge--sell">분할 매도</span>
+      <span class="kb-badge kb-badge--gain">실현손익 +221원 (+0.02%)</span>
+    </div>
+    <div class="kb-timeline-body">
+      <table class="kb-timeline-table">
+        <tr>
+          <td><strong>종목명</strong>: KODEX 머니마켓액티브 (488770)</td>
+          <td><strong>체결 단가</strong>: 102,752원</td>
+          <td><strong>체결 수량</strong>: 13주 (분할 · 15:11)</td>
+          <td><strong>정산 금액</strong>: 1,335,776원</td>
+        </tr>
+        <tr>
+          <td><strong>평균 매수가</strong>: 102,735원</td>
+          <td><strong>실현 손익</strong>: <strong style="color: var(--kb-sem-tip);">+221원</strong></td>
+          <td colspan="2"><strong>보유 기간</strong>: 1일 (수익률 <strong>+0.02%</strong>)</td>
+        </tr>
+      </table>
+      <p class="kb-timeline-desc">자동매매 체결 알림 (키움증권 15:11).</p>
+    </div>
+  </div>
+  <div class="kb-timeline-item">
+    <div class="kb-timeline-marker kb-timeline-marker--sell"></div>
+    <div class="kb-timeline-header">
+      <span class="kb-timeline-date">2026-12-18 (금)</span>
+      <span class="kb-badge kb-badge--sell">분할 매도</span>
+      <span class="kb-badge kb-badge--gain">실현손익 +221원 (+0.02%)</span>
+    </div>
+    <div class="kb-timeline-body">
+      <table class="kb-timeline-table">
+        <tr>
+          <td><strong>종목명</strong>: KODEX 머니마켓액티브 (488770)</td>
+          <td><strong>체결 단가</strong>: 102,752원</td>
+          <td><strong>체결 수량</strong>: 13주 (분할 · 15:06)</td>
+          <td><strong>정산 금액</strong>: 1,335,776원</td>
+        </tr>
+        <tr>
+          <td><strong>평균 매수가</strong>: 102,735원</td>
+          <td><strong>실현 손익</strong>: <strong style="color: var(--kb-sem-tip);">+221원</strong></td>
+          <td colspan="2"><strong>보유 기간</strong>: 1일 (수익률 <strong>+0.02%</strong>)</td>
+        </tr>
+      </table>
+      <p class="kb-timeline-desc">자동매매 체결 알림 (키움증권 15:06).</p>
+    </div>
+  </div>
+  <div class="kb-timeline-item">
+    <div class="kb-timeline-marker kb-timeline-marker--sell"></div>
+    <div class="kb-timeline-header">
+      <span class="kb-timeline-date">2026-12-18 (금)</span>
+      <span class="kb-badge kb-badge--sell">분할 매도</span>
+      <span class="kb-badge kb-badge--gain">실현손익 +221원 (+0.02%)</span>
+    </div>
+    <div class="kb-timeline-body">
+      <table class="kb-timeline-table">
+        <tr>
+          <td><strong>종목명</strong>: KODEX 머니마켓액티브 (488770)</td>
+          <td><strong>체결 단가</strong>: 102,752원</td>
+          <td><strong>체결 수량</strong>: 13주 (분할 · 15:05)</td>
+          <td><strong>정산 금액</strong>: 1,335,776원</td>
+        </tr>
+        <tr>
+          <td><strong>평균 매수가</strong>: 102,735원</td>
+          <td><strong>실현 손익</strong>: <strong style="color: var(--kb-sem-tip);">+221원</strong></td>
+          <td colspan="2"><strong>보유 기간</strong>: 1일 (수익률 <strong>+0.02%</strong>)</td>
+        </tr>
+      </table>
+      <p class="kb-timeline-desc">자동매매 체결 알림 (키움증권 15:05).</p>
+    </div>
+  </div>
+  <div class="kb-timeline-item">
+    <div class="kb-timeline-marker kb-timeline-marker--buy"></div>
+    <div class="kb-timeline-header">
+      <span class="kb-timeline-date">2026-12-17 (목)</span>
+      <span class="kb-badge kb-badge--buy">1차 매수 (선발대)</span>
+    </div>
+    <div class="kb-timeline-body">
+      <table class="kb-timeline-table">
+        <tr>
+          <td><strong>종목명</strong>: KODEX 머니마켓액티브 (488770)</td>
+          <td><strong>체결 단가</strong>: 102,735원</td>
+          <td><strong>체결 수량</strong>: 42주</td>
+          <td><strong>투입 금액</strong>: 4,314,870원</td>
+        </tr>
+      </table>
+      <p class="kb-timeline-desc">자동매매 체결 알림 (키움증권 15:30).</p>
+    </div>
+  </div>
   <div class="kb-timeline-item">
     <div class="kb-timeline-marker kb-timeline-marker--buy"></div>
     <div class="kb-timeline-header">
@@ -2609,6 +2696,10 @@
 
 | 체결일자 | 종목명 (티커) | 구분 | 체결단가 | 수량 | 체결총액 | 청산단가 | 실현손익 | 수익률 | 보유일 |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **12-18** | **KODEX 머니마켓액티브 (`488770`)** | 분할 매도 | 102,735원 | 13주 | 1,335,555원 | 102,752원 | **+221원** | **+0.02%** | **1일** |
+| **12-18** | **KODEX 머니마켓액티브 (`488770`)** | 분할 매도 | 102,735원 | 13주 | 1,335,555원 | 102,752원 | **+221원** | **+0.02%** | **1일** |
+| **12-18** | **KODEX 머니마켓액티브 (`488770`)** | 분할 매도 | 102,735원 | 13주 | 1,335,555원 | 102,752원 | **+221원** | **+0.02%** | **1일** |
+| **12-17** | **KODEX 머니마켓액티브 (`488770`)** | 매수 (1차) | 102,735원 | 42주 | 4,314,870원 | — | (미실현) | — | — |
 | **12-12** | [서비스나우 (`NOW`)](../../stocks/2026/12/servicenow.md) | 매수 (5차) | $76.17 | 56주 | $4,265.52 | — | (미실현) | — | — |
 | **12-08** | [서비스나우 (`NOW`)](../../stocks/2026/12/servicenow.md) | 매수 (4차) | $83.82 | 44주 | $3,688.08 | — | (미실현) | — | — |
 | **11-24** | **ProShares UltraPro QQQ (`TQQQ`)** | 매도 (청산) | $47.71 | 244주 | $11,641.43 | $49.75 | **+$497.57 (약 +668,800원)** | **+4.27%** | **6일** |
@@ -2743,9 +2834,10 @@
 
 | 종목명 (티커) | 비중 | 최초 진입일자 | 보유수량 | 평균매수가 | 현재가 | 평가손익 (수익률) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| [서비스나우 (`NOW`)](../../stocks/2026/12/servicenow.md) | **100.0%** | 2026-11-16 | 144주 | $84.33 | $75.55 | **-$1,263.66 (-10.41%)** |
+| [서비스나우 (`NOW`)](../../stocks/2026/12/servicenow.md) | **98.2%** | 2026-11-16 | 144주 | $84.33 | $79.49 | **-$696.30 (-5.73%)** |
+| **KODEX 머니마켓액티브 (`488770`)** | **1.8%** | 2026-12-17 | 3주 | 102,735원 | 102,755원 | **+60원 (+0.02%)** |
 
-> *비중은 총 투자원금(약 16,070,000원, 환율 1,323.70원 기준) 기준 비중입니다.*
+> *비중은 총 투자원금(약 16,665,000원, 환율 1,347.00원 기준) 기준 비중입니다.*
 
 
 ---
@@ -2754,11 +2846,11 @@
 
 | 운용 월 | 총 거래건수 | 익절 건수 | 손절 건수 | 승률 | 월간 실현손익 | 월간 수익률 (MWR) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 2건 | 0건 | 0건 | — | 0원 | — |
+| **2026-12** | 6건 | 3건 | 0건 | 100% | +663원 | +0.02% |
 | **2026-11** | 51건 | 20건 | 3건 | 87.0% | +4,338,236원 | +3.50% |
 | **2026-10** | 55건 | 16건 | 1건 | 94.1% | +1,347,400원 | +2.40% |
 | **2026-09** | 17건 | 3건 | 0건 | 100% | +720,800원 | +11.20% |
-| **누적 합계** | **125건** | **39건** | **4건** | **90.7%** | **+6,406,436원** | **+3.43%** |
+| **누적 합계** | **129건** | **42건** | **4건** | **91.3%** | **+6,407,099원** | **+3.36%** |
 
 ---
 
