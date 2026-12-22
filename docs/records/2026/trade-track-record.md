@@ -1,6 +1,6 @@
 # 실전 매매일지 및 포트폴리오 트랙레코드
 
-- **업데이트** : 2026-12-21(월) 15:36
+- **업데이트** : 2026-12-22(화) 16:07
 
 
 ## 일자별 총 평가금액 추이 (최근 3개월)
@@ -8,8 +8,8 @@
 <div class="kb-portfolio-metrics">
   <div class="kb-portfolio-metric-card">
     <span class="label">현재 총 평가금액</span>
-    <span class="value">약 19,594,000원</span>
-    <span class="sub">원금 약 20,524,000원 · 평가손익 -930,000원 (-4.53%)</span>
+    <span class="value">약 19,602,000원</span>
+    <span class="sub">원금 약 20,709,000원 · 평가손익 -1,108,000원 (-5.35%)</span>
   </div>
   <div class="kb-portfolio-metric-card">
     <span class="label">최근 3개월 최고 평가금액</span>
@@ -18,13 +18,13 @@
   </div>
   <div class="kb-portfolio-metric-card">
     <span class="label">현재 보유 포지션</span>
-    <span class="value">총 3개 종목</span>
-    <span class="sub">서비스나우 (78.9%) · KODEX 머니마켓액티브 (14.5%) · 삼성바이오로직스 (6.6%)</span>
+    <span class="value">총 2개 종목</span>
+    <span class="sub">서비스나우 (78.7%) · KODEX 머니마켓액티브 (21.3%)</span>
   </div>
   <div class="kb-portfolio-metric-card">
     <span class="label">최근 3개월 누적 실현손익</span>
-    <span class="value">+6,407,099원</span>
-    <span class="sub">총 46건 청산 (익절 42건 · 손절 4건 · 승률 91.3%)</span>
+    <span class="value">+6,452,099원</span>
+    <span class="sub">총 47건 청산 (익절 43건 · 손절 4건 · 승률 91.5%)</span>
   </div>
 </div>
 
@@ -87,7 +87,8 @@
       {"date": "2026-12-12", "date_label": "2026-12-12 (토)", "cost_krw": 16070000, "eval_krw": 14400000, "cost_str": "약 16,070,000원 ($12,142.86)", "eval_str": "약 14,400,000원 ($10,879.20)", "pnl_str": "-1,670,000원 (-10.41%)", "status": "평가 손실", "note": "NOW 5차 추가 매수 56주 (총 144주 · 1종목)", "pin": ""},
       {"date": "2026-12-17", "date_label": "2026-12-17 (목)", "cost_krw": 20747000, "eval_krw": 19736000, "cost_str": "약 20,747,000원", "eval_str": "약 19,736,000원", "pnl_str": "-1,010,000원 (-4.87%)", "status": "평가 손실", "note": "KODEX 머니마켓액티브 1차 자동매수 42주 (2종목)", "pin": ""},
       {"date": "2026-12-18", "date_label": "2026-12-18 (금)", "cost_krw": 16665000, "eval_krw": 15727000, "cost_str": "약 16,665,000원", "eval_str": "약 15,727,000원", "pnl_str": "-938,000원 (-5.63%)", "status": "평가 손실", "note": "KODEX 머니마켓액티브 39주 자동 분할매도 (잔여 3주 · 2종목)", "pin": ""},
-      {"date": "2026-12-21", "date_label": "2026-12-21 (월)", "cost_krw": 20524000, "eval_krw": 19594000, "cost_str": "약 20,524,000원", "eval_str": "약 19,594,000원", "pnl_str": "-930,000원 (-4.53%)", "status": "평가 손실", "note": "삼성바이오로직스 1차(1주) · KODEX 머니마켓액티브 2차(26주) 자동매수 (3종목)", "pin": "1,959만(현재)"}
+      {"date": "2026-12-21", "date_label": "2026-12-21 (월)", "cost_krw": 20524000, "eval_krw": 19594000, "cost_str": "약 20,524,000원", "eval_str": "약 19,594,000원", "pnl_str": "-930,000원 (-4.53%)", "status": "평가 손실", "note": "삼성바이오로직스 1차(1주) · KODEX 머니마켓액티브 2차(26주) 자동매수 (3종목)", "pin": ""},
+      {"date": "2026-12-22", "date_label": "2026-12-22 (화)", "cost_krw": 20709000, "eval_krw": 19602000, "cost_str": "약 20,709,000원", "eval_str": "약 19,602,000원", "pnl_str": "-1,108,000원 (-5.35%)", "status": "평가 손실", "note": "삼성바이오로직스 전량 익절(+3.31%) · KODEX 머니마켓액티브 3차(14주) 매수 (2종목)", "pin": "1,960만(현재)"}
     ]
   },
   "layer": [
@@ -104,7 +105,7 @@
         "x": {
           "field": "date",
           "type": "temporal",
-          "scale": {"domain": ["2026-09-21", "2026-12-22"]},
+          "scale": {"domain": ["2026-09-22", "2026-12-23"]},
           "axis": {
             "title": null,
             "format": "%m/%d",
@@ -217,6 +218,48 @@
 ## 시계열 매매 타임라인
 
 <div class="kb-timeline">
+  <div class="kb-timeline-item">
+    <div class="kb-timeline-marker kb-timeline-marker--buy"></div>
+    <div class="kb-timeline-header">
+      <span class="kb-timeline-date">2026-12-22 (화)</span>
+      <span class="kb-badge kb-badge--buy">3차 매수</span>
+    </div>
+    <div class="kb-timeline-body">
+      <table class="kb-timeline-table">
+        <tr>
+          <td><strong>종목명</strong>: KODEX 머니마켓액티브 (488770)</td>
+          <td><strong>체결 단가</strong>: 102,785원</td>
+          <td><strong>체결 수량</strong>: 14주 (15:30)</td>
+          <td><strong>투입 금액</strong>: 1,438,990원</td>
+        </tr>
+      </table>
+      <p class="kb-timeline-desc">자동매매 체결 알림 (키움증권 15:30). 기존 29주에 14주 추가 매수(총 43주, 평단 102,775원).</p>
+    </div>
+  </div>
+  <div class="kb-timeline-item">
+    <div class="kb-timeline-marker kb-timeline-marker--sell"></div>
+    <div class="kb-timeline-header">
+      <span class="kb-timeline-date">2026-12-22 (화)</span>
+      <span class="kb-badge kb-badge--sell">전량 청산</span>
+      <span class="kb-badge kb-badge--gain">실현손익 +45,000원 (+3.31%)</span>
+    </div>
+    <div class="kb-timeline-body">
+      <table class="kb-timeline-table">
+        <tr>
+          <td><strong>종목명</strong>: 삼성바이오로직스 (207940)</td>
+          <td><strong>체결 단가</strong>: 1,406,000원</td>
+          <td><strong>체결 수량</strong>: 1주 (전량 · 15:03)</td>
+          <td><strong>정산 금액</strong>: 1,406,000원</td>
+        </tr>
+        <tr>
+          <td><strong>평균 매수가</strong>: 1,361,000원</td>
+          <td><strong>실현 손익</strong>: <strong style="color: var(--kb-sem-tip);">+45,000원</strong></td>
+          <td colspan="2"><strong>보유 기간</strong>: 1일 (수익률 <strong>+3.31%</strong>)</td>
+        </tr>
+      </table>
+      <p class="kb-timeline-desc">자동매매 체결 알림 (키움증권 15:03). 전량 익절 청산 완료.</p>
+    </div>
+  </div>
   <div class="kb-timeline-item">
     <div class="kb-timeline-marker kb-timeline-marker--buy"></div>
     <div class="kb-timeline-header">
@@ -2733,6 +2776,8 @@
 
 | 체결일자 | 종목명 (티커) | 구분 | 체결단가 | 수량 | 체결총액 | 청산단가 | 실현손익 | 수익률 | 보유일 |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **12-22** | **KODEX 머니마켓액티브 (`488770`)** | 매수 (3차) | 102,785원 | 14주 | 1,438,990원 | — | (미실현) | — | — |
+| **12-22** | [삼성바이오로직스 (`207940`)](../../stocks/2026/10/samsung-biologics.md) | 매도 (청산) | 1,361,000원 | 1주 | 1,361,000원 | 1,406,000원 | **+45,000원** | **+3.31%** | **1일** |
 | **12-21** | **KODEX 머니마켓액티브 (`488770`)** | 매수 (2차) | 102,775원 | 26주 | 2,672,150원 | — | (미실현) | — | — |
 | **12-21** | [삼성바이오로직스 (`207940`)](../../stocks/2026/10/samsung-biologics.md) | 매수 (1차) | 1,361,000원 | 1주 | 1,361,000원 | — | (미실현) | — | — |
 | **12-18** | **KODEX 머니마켓액티브 (`488770`)** | 분할 매도 | 102,735원 | 13주 | 1,335,555원 | 102,752원 | **+221원** | **+0.02%** | **1일** |
@@ -2873,11 +2918,10 @@
 
 | 종목명 (티커) | 비중 | 최초 진입일자 | 보유수량 | 평균매수가 | 현재가 | 평가손익 (수익률) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| [서비스나우 (`NOW`)](../../stocks/2026/12/servicenow.md) | **78.9%** | 2026-11-16 | 144주 | $84.33 | $79.49 | **-$696.30 (-5.73%)** |
-| **KODEX 머니마켓액티브 (`488770`)** | **14.5%** | 2026-12-17 | 29주 | 102,771원 | 102,775원 | **+120원 (+0.00%)** |
-| [삼성바이오로직스 (`207940`)](../../stocks/2026/10/samsung-biologics.md) | **6.6%** | 2026-12-21 | 1주 | 1,361,000원 | 1,359,000원 | **-2,000원 (-0.15%)** |
+| [서비스나우 (`NOW`)](../../stocks/2026/12/servicenow.md) | **78.7%** | 2026-11-16 | 144주 | $84.33 | $78.59 | **-$825.90 (-6.80%)** |
+| **KODEX 머니마켓액티브 (`488770`)** | **21.3%** | 2026-12-17 | 43주 | 102,775원 | 102,785원 | **+410원 (+0.01%)** |
 
-> *비중은 총 투자원금(약 20,524,000원, 환율 1,332.68원 기준) 기준 비중입니다.*
+> *비중은 총 투자원금(약 20,709,000원, 환율 1,341.52원 기준) 기준 비중입니다.*
 
 
 ---
@@ -2886,11 +2930,11 @@
 
 | 운용 월 | 총 거래건수 | 익절 건수 | 손절 건수 | 승률 | 월간 실현손익 | 월간 수익률 (MWR) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 8건 | 3건 | 0건 | 100% | +663원 | +0.02% |
+| **2026-12** | 10건 | 4건 | 0건 | 100% | +45,663원 | +0.85% |
 | **2026-11** | 51건 | 20건 | 3건 | 87.0% | +4,338,236원 | +3.50% |
 | **2026-10** | 55건 | 16건 | 1건 | 94.1% | +1,347,400원 | +2.40% |
 | **2026-09** | 17건 | 3건 | 0건 | 100% | +720,800원 | +11.20% |
-| **누적 합계** | **131건** | **42건** | **4건** | **91.3%** | **+6,407,099원** | **+3.36%** |
+| **누적 합계** | **133건** | **43건** | **4건** | **91.5%** | **+6,452,099원** | **+3.36%** |
 
 ---
 
